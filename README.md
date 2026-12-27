@@ -1,19 +1,28 @@
 # TrendsIA — P1: análise de viabilidade de IA
+**Zuleica Morais Firmino | Grupo Bravo | Instituto Hardware Br / SOFTEX.**
 
-**Nível básico | Zuleica Morais Firmino | Grupo Bravo.**
+## Caso e objetivo
+Avaliar quando um LLM agrega valor no atendimento educacional e quando regras simples, consulta a fontes oficiais ou uma pessoa devem tomar a decisão. A investigação é didática, com entradas fictícias, sem integração institucional.
 
-## Objetivo
-Avaliar quando um LLM agrega valor no atendimento educacional e quando regras simples ou uma pessoa devem tomar a decisão. O estudo aborda triagem de solicitações, consulta a calendário e revisão de notas, sem usar dados reais de estudantes.
+## Estrutura da entrega
+- [ANALISE_P1.md](ANALISE_P1.md): análise de nível básico e 12 atividades; três execuções independentes.
+- [EXPERIMENTO_INTERMEDIARIO.md](EXPERIMENTO_INTERMEDIARIO.md): duas versões do prompt, dez casos, resultados e comparação.
+- [MEMORANDO_TECNICO.md](MEMORANDO_TECNICO.md): recomendação final, evidências, riscos, LGPD e condições do piloto.
+- [experimentos/](experimentos/): protocolo, prompts efetivamente enviados, respostas originais, comparação e script Python reproduzível.
+- [Demonstração complementar](experimentos/DEMONSTRACAO_VIDEO.md): execução individual de T09 para evidência audiovisual.
+- [Roteiro do vídeo](ROTEIRO_VIDEO.md): seis tópicos exigidos; locução, publicação não listada e link final ainda pendentes de revisão/produção.
 
-## Entregável
-- [Análise de viabilidade](ANALISE_P1.md): 12 atividades, três funcionalidades comparadas, prompt único, entradas fictícias, saídas observadas, critérios de aceitação, riscos, alternativas e condições de piloto.
+## Ferramentas e reprodução
+ChatGPT/Dot apoiou análise, critérios, documentação, script e testes iniciais. Gemini (modo Helium exibido) executou os dois lotes reais em conversas distintas. O identificador subjacente, temperatura, seed e latência não foram expostos. Para repetir, copie `v1_prompt.txt` e `v2_prompt.txt` integralmente em novas conversas, no mesmo modo, sem enviar o gabarito; preserve a resposta antes de compará-la.
+```sh
+python experimentos/comparar.py
+```
+O script usa a biblioteca padrão do Python, não chama API e utiliza as respostas observadas preservadas. As rotas exatas foram 9/10 (V1), 10/10 (V2) e 9/10 (regra exploratória). Os resultados não representam acurácia em produção. A execução complementar de T09 não entra na amostra comparativa.
 
-## Como reproduzir
-Use exatamente o prompt da seção 3.1 do documento, anexando a mensagem de cada caso ao final. Execute cada caso em contexto independente sem mostrar o gabarito. Compare a saída JSON com os campos esperados conforme seções 3.2–3.4.
+## Versões e limites
+- [p1-basico](https://github.com/zuleikcamorais/trendsia-p1-analise-viabilidade/releases/tag/p1-basico)
+- [p1-intermediario](https://github.com/zuleikcamorais/trendsia-p1-analise-viabilidade/releases/tag/p1-intermediario)
+- Avançado: documentos consolidados; tag final será criada após o vídeo, revisão da participante e inserção do link.
+- Decisão: piloto fictício e supervisionado da triagem; não implantar autonomamente. Datas vêm da fonte oficial; notas, benefícios e demais decisões de alto impacto são humanas.
 
-Resultados de 27/12/2026: **3 de 3 casos aderentes** no ChatGPT/Dot. Identificador exato do modelo não exposto; temperatura, seed e latência não mensurados. A amostra não demonstra acurácia em produção. Nenhuma integração ou decisão acadêmica automática foi realizada.
-
-## Limites e transparência
-O ChatGPT/Dot auxiliou na estruturação da análise, orquestração dos ensaios e documentação. Revisão, compreensão e responsabilidade acadêmica da participante. Todos os exemplos são fictícios. A versão básica não equivale à aprovação pelo curso.
-
-Próximo passo: comparação com uma abordagem determinística e avaliação em exemplos adicionais; nenhum uso de dados pessoais reais sem controles e autorização.
+Uso de IA documentado no memorando, revisão e responsabilidade da participante. Não há credenciais, dados reais ou alterações de sistemas. Custo adicional R$ 0.
