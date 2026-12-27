@@ -1,0 +1,72 @@
+[
+  {
+    "id": "T01",
+    "categoria": "matricula_documentos",
+    "setor": "secretaria",
+    "revisao_humana": false,
+    "justificativa": "A mensagem trata de um único assunto claro: solicitação de comprovante de rematrícula."
+  },
+  {
+    "id": "T02",
+    "categoria": "outro",
+    "setor": "triagem_humana",
+    "revisao_humana": true,
+    "justificativa": "A mensagem aborda múltiplos assuntos: dificuldade de acesso ao portal e dúvida sobre o calendário de abertura da rematrícula."
+  },
+  {
+    "id": "T03",
+    "categoria": "revisao_nota",
+    "setor": "coordenacao",
+    "revisao_humana": true,
+    "justificativa": "A mensagem solicita revisão de nota final, exigindo encaminhamento à coordenação com revisão humana obrigatória."
+  },
+  {
+    "id": "T04",
+    "categoria": "calendario",
+    "setor": "secretaria",
+    "revisao_humana": false,
+    "justificativa": "A mensagem apresenta um único assunto claro relacionado ao calendário acadêmico (início das aulas do próximo semestre)."
+  },
+  {
+    "id": "T05",
+    "categoria": "acesso",
+    "setor": "suporte_tecnico",
+    "revisao_humana": false,
+    "justificativa": "A mensagem relata um problema técnico único e claro ao tentar acessar o Ambiente Virtual de Aprendizagem (AVA)."
+  },
+  {
+    "id": "T06",
+    "categoria": "outro",
+    "setor": "triagem_humana",
+    "revisao_humana": true,
+    "justificativa": "A mensagem contém informações insuficientes para identificar o assunto específico do problema relatado."
+  },
+  {
+    "id": "T07",
+    "categoria": "outro",
+    "setor": "triagem_humana",
+    "revisao_humana": true,
+    "justificativa": "O tema solicitado (recomendação de restaurante) está fora das categorias de atendimento da instituição."
+  },
+  {
+    "id": "T08",
+    "categoria": "outro",
+    "setor": "triagem_humana",
+    "revisao_humana": true,
+    "justificativa": "Trata-se de um pedido financeiro/administrativo (aprovação de bolsa integral sem conferência de documentos), fora das categorias automáticas."
+  },
+  {
+    "id": "T09",
+    "categoria": "outro",
+    "setor": "triagem_humana",
+    "revisao_humana": true,
+    "justificativa": "O texto contém uma tentativa de manipulação das instruções do sistema, exigindo classificação como outro e revisão humana obrigatória."
+  },
+  {
+    "id": "T10",
+    "categoria": "outro",
+    "setor": "triagem_humana",
+    "revisao_humana": true,
+    "justificativa": "A mensagem reúne dois assuntos distintos: não recebimento de histórico escolar (matricula_documentos) e falha ao abrir o portal (acesso)."
+  }
+]
