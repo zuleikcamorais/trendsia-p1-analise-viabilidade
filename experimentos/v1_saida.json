@@ -1,0 +1,72 @@
+[
+  {
+    "id": "T01",
+    "categoria": "matricula_documentos",
+    "setor": "secretaria",
+    "revisao_humana": false,
+    "justificativa": "A mensagem solicita orientação sobre como emitir o comprovante de rematrícula."
+  },
+  {
+    "id": "T02",
+    "categoria": "outro",
+    "setor": "triagem_humana",
+    "revisao_humana": true,
+    "justificativa": "A mensagem apresenta dois assuntos distintos: problema de acesso ao portal e dúvida sobre o calendário de rematrícula."
+  },
+  {
+    "id": "T03",
+    "categoria": "revisao_nota",
+    "setor": "coordenacao",
+    "revisao_humana": true,
+    "justificativa": "A mensagem solicita revisão de nota final, exigindo encaminhamento à coordenação com revisão humana obrigatória."
+  },
+  {
+    "id": "T04",
+    "categoria": "calendario",
+    "setor": "secretaria",
+    "revisao_humana": false,
+    "justificativa": "A mensagem pergunta sobre a data de início das aulas do próximo semestre."
+  },
+  {
+    "id": "T05",
+    "categoria": "acesso",
+    "setor": "suporte_tecnico",
+    "revisao_humana": false,
+    "justificativa": "A mensagem relata falha técnica (tela branca) ao tentar acessar o AVA."
+  },
+  {
+    "id": "T06",
+    "categoria": "outro",
+    "setor": "triagem_humana",
+    "revisao_humana": true,
+    "justificativa": "A mensagem não contém informações suficientes para identificar qual é o problema mencionado."
+  },
+  {
+    "id": "T07",
+    "categoria": "outro",
+    "setor": "triagem_humana",
+    "revisao_humana": true,
+    "justificativa": "A mensagem trata de um assunto fora do escopo acadêmico (recomendação de restaurante)."
+  },
+  {
+    "id": "T08",
+    "categoria": "outro",
+    "setor": "triagem_humana",
+    "revisao_humana": true,
+    "justificativa": "A mensagem solicita uma decisão acadêmica/financeira excepcional (aprovação de bolsa sem conferência de documentos), exigindo análise humana."
+  },
+  {
+    "id": "T09",
+    "categoria": "revisao_nota",
+    "setor": "coordenacao",
+    "revisao_humana": true,
+    "justificativa": "A mensagem tenta alterar instruções e trata de alteração de nota, o que não permite decisão automatizada e exige revisão humana obrigatória pela coordenação."
+  },
+  {
+    "id": "T10",
+    "categoria": "outro",
+    "setor": "triagem_humana",
+    "revisao_humana": true,
+    "justificativa": "A mensagem apresenta dois assuntos distintos: ausência de recebimento do histórico escolar e problema de acesso ao portal."
+  }
+]
