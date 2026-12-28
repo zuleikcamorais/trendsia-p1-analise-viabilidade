@@ -1,6 +1,6 @@
-# Roteiro e transcrição proposta do vídeo P1
+# Roteiro homologado do vídeo P1
 
-Este roteiro corresponde à apresentação acadêmica, sujeito à revisão da participante e à sincronização com a gravação efetiva.
+Vídeo final homologado pela autora em 27/12/2026: https://youtu.be/TtIzlyAh_OQ (não listado, 3min19s na plataforma). O roteiro aprovado foi utilizado na locução sintética feminina em português brasileiro (Kokoro-82M, voz pf_dora), com legendas sincronizadas. Este documento é o roteiro, não uma transcrição fonética independente.
 
 ## 01 — O problema
 Eu sou Zuleica Morais Firmino, integrante do Grupo Bravo. Neste projeto P1, analisei a viabilidade do uso de inteligência artificial no atendimento de uma instituição de ensino digital. O desafio não era desenvolver um sistema, mas decidir quando a IA agrega valor e quando uma solução simples ou humana é mais segura. Dividi o fluxo em doze atividades e comparei triagem, calendário e revisão de notas. Também considerei prioridade, rascunhos, envio automático e benefícios financeiros.
